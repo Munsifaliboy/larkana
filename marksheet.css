@@ -1,0 +1,30 @@
+*{
+    padding: 0%;
+    margin-top: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(231, 212, 186);
+}
+
+
+
+
+h2{
+    color: blue;
+    text-align: center;
+    text-transform: uppercase;
+    
+}
+h3{
+    text-align:center;   
+    color:red;
+    text-transform: uppercase;
+}
+h4{
+    margin-top: 0%;
+    text-align: right;
+    text-transform: uppercase;
+
+}
+h5{
+    text-align: right;
+}

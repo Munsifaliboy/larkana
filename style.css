@@ -1,0 +1,14 @@
+*{
+    padding: 0%;
+    margin: opx;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #adc0c1;
+    color: #393E46;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow:2px 2px #ada4a4;
+    
+}
+.head{
+    margin-top: 5%;
+}
